@@ -1,7 +1,7 @@
 ---
-title: Jane Doe
-subtitle: Open-Source Software Engineer & Data Scientist
-description: Jane Doe, Assistant Professor at Example University, builds open-source tools for data science and machine learning.
+title: Souleymane Maman Nouri Souley
+subtitle: Environmental & Aquatic Scientist | Freshwater Fisheries Ecology | Ocean-Atmosphere Interaction | Remote Sensing
+description: Souleymane Maman Nouri, an Environmental and Aquatic Sciences Researcher, specializes in fisheries ecology, aquatic biodiversity, climate change, marine sciences, GIS, and remote sensing.
 # thumbnail: images/profile-thumbnail.webp
 ---
 
@@ -10,8 +10,8 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :::{grid-item}
 :columns: 12 12 4 4
 
-```{image} logo.png
-:alt: Jane Doe
+```{image} logo.jpg
+:alt: Souleymane Maman Nouri Souley
 :width: 95%
 ```
 
@@ -20,22 +20,24 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :::{grid-item}
 :columns: 12 12 8 8
 
-**Software Engineer** | **Data Scientist**
+**Fisheries Ecology | Aquatic Biodiversity | Climate Change | Marine Sciences | GIS & Remote Sensing**
 
-[Department of Computer Science](https://example.com/cs), Example University
+[WASCAL Cabo Verde School](https://wascalcv.org/), Universidade Técnica do Atlântico (UTA) | Instituto de Engenharia e Ciências do Mar (ISECMAR)
 
-[123 Science Building](https://maps.google.com), Anytown, ST 12345
+[Niamey 4 Municipal District](https://maps.app.goo.gl/2f5hiPfkbFu2D9MH7), Bassora, Niamey-Niger
 
-[jane.doe@example.com](mailto:jane.doe@example.com) | [example.com](https://example.com)
+[ssouley@uta.cv](mailto:ssouley@uta.cv) | [uta.cv](https://uta.cv)
 
-**Research Interests:** Data Science, Machine Learning, Open-Source Software Development, Cloud Computing
+**Research Interests:**  Freshwater Ecology and Biodiversity, Fisheries Science, Marine Ecology and Oceanography, Climate Change, GIS and Remote Sensing, Ecological Modelling, Environmental Assessment.
+
 
 [CV (PDF)](cv.pdf) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000) |
-[LinkedIn](https://www.linkedin.com/in/username) |
-[GitHub](https://github.com/username) |
-[Twitter](https://twitter.com/username)
+[Google Scholar](https://scholar.google.com/citations?user=c5ub8zIAAAAJ&hl=en) |
+[ORCID](https://orcid.org/0009-0007-9857-0392) |
+[LinkedIn](https://www.linkedin.com/in/souleymanemamannourisouley) |
+[GitHub](https://github.com/halieute) |
+[Twitter](https://twitter.com/NouriSoule22856) |
+[ResearchGate](https://www.researchgate.net/profile/Souleymane-Souley?ev=hdr_xprf)
 
 :::
 ::::
@@ -44,37 +46,23 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 
 ## Featured Projects
 
-::::{grid} 2 2 4 4
+### Freshwater Fish Biodiversity in the Niger River
 
-:::{card}
-:link: https://mystmd.org
-![mystmd](pages/images/myst.webp)
-+++
-**MyST**
-:::
+Research on the diversity, ecology, and exploitation of Mormyridae fish species in the Niger River, with particular attention to freshwater biodiversity and fisheries resource management.
 
-:::{card}
-:link: https://jupyterbook.org
-![jupyter-book](pages/images/jupyter-book.webp)
-+++
-**Jupyter Book**
-:::
+### Marine Phytoplankton and Environmental Variability
 
-:::{card}
-:link: https://jupyter.org
-![jupyter](pages/images/jupyter.webp)
-+++
-**Jupyter**
-:::
+Investigation of phytoplankton variability in the Atlantic Ocean around Cabo Verde, examining relationships with environmental factors such as chlorophyll-a, sea surface temperature, wind, and atmospheric dust.
 
-:::{card}
-:link: https://python.org
-![python](pages/images/python.webp)
-+++
-**Python**
-:::
+### GIS and Remote Sensing for Environmental Monitoring
 
-::::
+Application of QGIS, ArcGIS, Google Earth Engine, and geospatial data analysis to environmental monitoring, aquatic ecosystem assessment, and natural resource management.
+
+### Aquatic Ecosystem Conservation
+
+Research interests and environmental activities addressing aquatic biodiversity conservation, sustainable fisheries, water quality, and ecosystem restoration.
+
+[Explore my research](pages/research.md)
 
 ---
 
@@ -128,9 +116,9 @@ Latest updates and milestones
 
 ## Recent News
 
-- **2026-04-01** - Launched personal website with MyST Markdown
+<!-- - **2026-04-01** - Launched personal website with MyST Markdown
 - **2026-03-15** - Published new paper on machine learning
 - **2026-02-01** - Released version 2.0 of open-source project
-- **2026-01-10** - Received Best Paper Award at Conference 2026
+- **2026-01-10** - Received Best Paper Award at Conference 2026 -->
 
 [See all news →](pages/news)

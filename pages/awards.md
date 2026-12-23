@@ -7,16 +7,9 @@ keywords:
   - Recognition
 ---
 
-# Awards & Honors
+## Scholarships
 
-A selection of awards and honors recognizing contributions to open-source software, research, and education.
-
-| Year | Award |
-|------|-------|
-| 2026 | Outstanding Research Award, Example University |
-| 2025 | Best Paper Award, International Data Science Conference |
-| 2024 | Open Source Contributor Award, Open Source Foundation |
-| 2023 | Early Career Research Award, College of Sciences, Example University |
-| 2022 | Graduate Teaching Award, Department of Computer Science, Example University |
-| 2021 | NSF CAREER Award |
-| 2020 | Best Dissertation Award, Example University |
+- **WASCAL Master Research Programme Scholarship (Current)**
+  - Full scholarship for the Master Research Programme in **Climate Change & Marine Sciences (MRP-CCMS)** at **The Atlantic Technical University, Cabo Verde**.
+  - Programme funded under the WASCAL Capacity Building Programme by the **German Federal Ministry of Research, Technology and Space (BMFTR)**, in partnership with West African member countries.
+  - Academic consortium includes the Atlantic Technical University, GEOMAR Helmholtz Centre for Ocean Research Kiel, the University of Kiel, the Thunen Institute, and INDP (Cabo Verde).

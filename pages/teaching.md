@@ -1,61 +1,99 @@
 ---
 title: Teaching
-description: Courses taught and student mentoring.
+description: Academic teaching, professional training, and educational activities of Maman Nouri Souley Souleymane in ichthyology, fisheries science, aquaculture, and environmental management.
 keywords:
   - Teaching
-  - Courses
-  - Mentoring
+  - Ichthyology
+  - Fisheries Science
+  - Aquaculture
+  - Environmental Education
+  - Professional Training
+  - Capacity Building
 ---
 
-# Teaching
+## Teaching and Training
 
-Dr. Doe teaches courses in computer science and data science at Example University.
+My teaching and training activities focus on aquatic sciences, fisheries, environmental management, and professional capacity building.
 
-## Self-Paced Online Courses
+I am committed to sharing scientific knowledge, strengthening technical competencies, and supporting the development of practical skills among students, professionals, and local communities.
 
-| Course | Title | Website |
-|--------|-------|---------|
-| CS 101 | Introduction to Programming | [Website](https://example.com/cs101) |
-| DS 201 | Data Science Fundamentals | [Website](https://example.com/ds201) |
-
----
-
-## Courses at Example University
-
-| Course | Title | Semesters |
-|--------|-------|-----------|
-| CS 301 | Machine Learning | Fall 2023, Fall 2024, Fall 2025 |
-| CS 401 | Deep Learning | Spring 2024, Spring 2025 |
-| DS 501 | Advanced Data Science | Fall 2024 |
+My educational experience includes undergraduate teaching in ichthyology and professional training in fish health, fisheries-related activities, entrepreneurship, and business management.
 
 ---
 
-## Courses at Previous University
+### Academic Teaching
 
-| Course | Title | Semesters |
-|--------|-------|-----------|
-| CS 110 | Programming Fundamentals | Fall 2020, Spring 2021 |
-| CS 210 | Data Structures | Fall 2021, Spring 2022 |
+| Course | Academic Level | Main Topics | Activities |
+|---|---|---|---|
+| **Ichthyology** | First-year undergraduate students | Fish biology, classification, morphology, diversity, and aquatic ecology | Course delivery, learning assessments, and student support |
 
 ---
 
-## Mentoring
+### Professional Training Delivered
 
-### Current Students
+| Period | Training Programme | Beneficiaries | Location |
+|---|---|---|---|
+| **March 2023** | Fish Health and Zoonotic Fish Diseases | Fish farmers and fish traders | Eight regions of Niger |
+| **March–April 2022** | Entrepreneurship and Business Management (GERME), PARCA Project | Project beneficiaries | Bosso, Kabalewa, Toumour, and N'Guelbeli, Niger |
 
-| Name | Program | Topic |
-|------|---------|-------|
-| Alice Smith | Ph.D. | Machine learning for scientific discovery |
-| Bob Johnson | M.S. | Cloud computing optimization |
+---
 
-### Past Students
+### Teaching Areas
 
-:::{dropdown} Graduated
-:open:
+| Teaching Area | Topics |
+|---|---|
+| **Ichthyology** | Fish biology, taxonomy, morphology, ecology, and biodiversity |
+| **Fisheries Science** | Fisheries resources, fish population dynamics, and sustainable fisheries management |
+| **Aquatic Ecology** | Freshwater ecosystems, aquatic biodiversity, and environmental interactions |
+| **Aquaculture** | Fish production, fish health, and aquaculture management |
+| **Environmental Sciences** | Environmental assessment, conservation, and sustainable natural resource management |
+| **GIS and Remote Sensing** | Geospatial analysis and environmental monitoring applications |
 
-| Name | Program | Topic | Year |
-|------|---------|-------|------|
-| Carol Williams | M.S. | Natural language processing | 2025 |
-| David Brown | M.S. | Computer vision applications | 2024 |
+---
 
-:::
+### Teaching and Assessment Activities
+
+My academic teaching activities include:
+
+- Preparation and delivery of course content.
+- Development of teaching and learning materials.
+- Preparation of student assessments.
+- Evaluation of student learning outcomes.
+- Support for students in understanding scientific concepts.
+- Promotion of practical and interdisciplinary approaches to aquatic sciences.
+
+---
+
+### Professional Capacity Building
+
+My professional training activities aim to strengthen knowledge and practical skills in:
+
+- Fish health and disease prevention.
+- Fisheries and aquaculture management.
+- Entrepreneurship and business management.
+- Sustainable natural resource management.
+- Environmental awareness.
+- Community development.
+
+---
+
+### Educational Interests
+
+I am interested in developing educational resources and training programmes in:
+
+- Ichthyology and fish biodiversity.
+- Freshwater ecology and limnology.
+- Fisheries science and aquaculture.
+- Environmental monitoring.
+- GIS and remote sensing.
+- Applied environmental data analysis.
+
+---
+
+### Teaching Philosophy
+
+My teaching approach emphasizes scientific understanding, practical applications, critical thinking, and active student participation.
+
+I aim to connect theoretical knowledge with real-world environmental challenges, particularly those affecting aquatic ecosystems, fisheries resources, and sustainable development in Africa.
+
+Through teaching and professional training, I seek to contribute to scientific capacity building and the development of future environmental and aquatic science professionals.

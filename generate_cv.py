@@ -286,8 +286,8 @@ def gen_preamble():
     ),
     custom: (
       (text: "username", icon: "twitter", link: "https://twitter.com/username"),
-      (text: "Jane Doe", icon: "linkedin", link: "https://www.linkedin.com/in/username"),
-      (text: "Jane Doe", icon: "google-scholar", link: "https://scholar.google.com"),
+      (text: "Souleymane Maman Nouri Souley", icon: "linkedin", link: "https://www.linkedin.com/in/username"),
+      (text: "Souleymane Maman Nouri Souley", icon: "google-scholar", link: "https://scholar.google.com"),
       (text: "0000-0000-0000-0000", icon: "orcid", link: "https://orcid.org/0000-0000-0000-0000"),
     ),
   ),
@@ -304,7 +304,7 @@ def gen_preamble():
 #set heading(bookmarked: true)
 
 // Set PDF document title
-#set document(title: "Jane Doe - CV")"""
+#set document(title: "Souleymane Maman Nouri Souley - CV")"""
 
 
 def gen_education(about):

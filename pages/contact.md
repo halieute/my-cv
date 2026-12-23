@@ -7,16 +7,17 @@ description: Contact information for collaboration, speaking invitations, or que
 
 Feel free to reach out for collaboration, speaking invitations, or questions about open-source software.
 
-**Email:** [jane.doe@example.com](mailto:jane.doe@example.com)
+**Email:** [ssouley@uta.cv](mailto:ssouley@uta.cv)
 
-**Phone:** +1-234-567-8901
+**Phone:** +22799717923/89771230
 
-**Office:** [123 Science Building](https://maps.google.com), Example University, Anytown, ST 12345
+**Office:** [Niamey 4 Municipal District](https://maps.app.goo.gl/2f5hiPfkbFu2D9MH7), Bassora, Niamey-Niger
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/username) |
-[Twitter](https://twitter.com/username) |
-[GitHub](https://github.com/username) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000)
+[LinkedIn](https://www.linkedin.com/in/souleymanemamannourisouley) |
+[Twitter](https://twitter.com/NouriSoule22856) |
+[GitHub](https://github.com/halieute) |
+[Google Scholar](https://scholar.google.com/citations?user=c5ub8zIAAAAJ&hl=en) |
+[ORCID](https://orcid.org/0009-0007-9857-0392) |
+[Researchgate](https://www.researchgate.net/profile/Souleymane-Souley?ev=hdr_xprf)
