@@ -277,12 +277,13 @@ def gen_preamble():
     lastname: "Maman Nouri Souley",
     email: "ssouley@uta.cv",
     phone: "+22789771230",
-    homepage: "https://example.com",
+    homepage: "https://halieute.github.io/my-cv/",
     github: "halieute",
     address: "Bassora, Niamey, Niger",
     positions: (
-      "Assistant Professor",
-      "Data Scientist",
+      "Environmental & Aquatic Sciences Researcher",
+      ""Fisheries & Marine Sciences Researcher",
+  "Geospatial Analyst"",
     ),
     custom: (
       (text: "NouriSoule22856", icon: "twitter", link: "https://twitter.com/NouriSoule22856"),
