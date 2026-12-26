@@ -21,7 +21,7 @@ from feedgen.feed import FeedGenerator
 SITE_URL = "https://example.com"
 SITE_TITLE = "Souleymane Maman Nouri Souley's Blog"
 SITE_SUBTITLE = "Thoughts on data science, open-source software, and teaching."
-AUTHOR = {"name": "Souleymane Maman Nouri Souley", "email": "jane.doe@example.com"}
+AUTHOR = {"name": "Souleymane Maman Nouri Souley", "email": "ssouley@uta.cv"}
 LANGUAGE = "en"
 
 FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n(.*)$", re.DOTALL)
