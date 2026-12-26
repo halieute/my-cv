@@ -72,18 +72,16 @@ My research experience encompasses freshwater ecosystems of the Niger River and 
 
 ### Funded
 
-:::{dropdown} As PI
+:::{dropdown} ECOP
 :open:
 
-**J. Doe** (PI). "Scalable Data Science Infrastructure." National Science Foundation (NSF). $500,000. 2024--2027.
 
-**J. Doe** (PI). "Open-Source Tools for Machine Learning." Department of Energy (DOE). $250,000. 2023--2025.
 
 :::
 
-:::{dropdown} As Co-PI
+:::{dropdown} ECOP
 
-J. Smith (PI), **J. Doe** (Co-PI). "Cloud Computing for Scientific Research." NSF. $750,000. 2024--2028.
+
 
 :::
 
