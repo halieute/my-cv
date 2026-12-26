@@ -282,7 +282,7 @@ def gen_preamble():
     address: "Bassora, Niamey, Niger",
     positions: (
       "Environmental & Aquatic Sciences Researcher",
-      ""Fisheries & Marine Sciences Researcher, Geospatial Analyst",
+      "Fisheries & Marine Sciences Researcher, Geospatial Analyst",
     ),
     custom: (
       (text: "NouriSoule22856", icon: "twitter", link: "https://twitter.com/NouriSoule22856"),
