@@ -112,7 +112,7 @@ My research experience encompasses freshwater ecosystems of the Niger River and 
 
 5. **Souley, S. M. N.**, Abdou, I. F., Mounkaila, O. A. S., Ado, M. I., Mahaman, H., & Abdou, I.
 
-   *Comparative Zootechnical Performance of Three Nile Tilapia (*Oreochromis niloticus*) Strains (*SH-LHA, BIG NIN, and SONA*) from Larval Stage to Pre-Fattening in Niger.*
+   *Comparative Zootechnical Performance of Three Nile Tilapia (*Oreochromis niloticus*) Strains (SH-LHA, BIG NINE, and SONA) from Larval Stage to Pre-Fattening in Niger.*
 :::
 ---
 
